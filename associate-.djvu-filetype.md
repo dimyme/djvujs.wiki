@@ -22,7 +22,9 @@ How to combine it with   https://addons.mozilla.org/en-US/firefox/addon/djvu-js-
 
 But still one cannot open some "file123.djvu" directly with firefox and see the content straight away. Bummer!
 
-issues discussed at:
+***
+
+### issues discussed at:
 https://github.com/RussCoder/djvujs/issues/13
 
  
