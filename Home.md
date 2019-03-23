@@ -1,1 +1,1 @@
-home sweet home
+see https://github.com/dimyme/djvujs/wiki/associate-.djvu-filetype
