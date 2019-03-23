@@ -31,7 +31,8 @@ But still one cannot open some "file123.djvu" directly with firefox and see the 
 
 Mozilla intended Firefox to open (associated) HTML and .XPI files, but not much else. It is not possible to open e.g. DJVU files or EPUB-files directly (meaning by click on file in file-explorer KDE Dolphin or the likes). Bummer!
 
-http://kb.mozillazine.org/Opening_files_using_plugins seems not to contradict this.
+http://kb.mozillazine.org/Opening_files_using_plugins seems not to contradict this. In fact, the following quote was found inaccurate here:  
+>It is also possible to invoke the associated plugin to automatically open a file by clicking on a direct download link (for example, a link to a .SWF or .MP3 file), by opening a bookmark to the file, or by using the browser to open a file stored locally on your computer.
 
 ***
 
