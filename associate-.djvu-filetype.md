@@ -9,6 +9,10 @@
 
     plain link:   djvu.org/docs/2001_efficient_compression.djvu
 
+in contrast, try experimenting with this link:
+
+          http://portecle.sourceforge.net/webstart/portecle.jnlp
+***
 ***
 associate .djvu filetype to open directly with ffox:
 
