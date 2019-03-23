@@ -2,7 +2,7 @@
 
 ***
 
-[djvu.org/docs/2001_efficient_compression.djvu](http://djvu.org/docs/2001_efficient_compression.djvu) markup as link 
+[djvu.org/docs/2001_efficient_compression.djvu](http://djvu.org/docs/2001_efficient_compression.djvu) markup as link, find right-click entry of DjVu-Viewer offering to open the file (circumventing the other add-on)
 
 ***
 
