@@ -12,7 +12,7 @@
 ***
 associate .djvu filetype to open directly with ffox:
 
-[ffox](http://kb.mozillazine.org/File_types_and_download_actions)  states that they couldnt fix a glaring bug since 2016. As a consequence, you cannot modify "open with" so firefox itself opens a certain filetype, such as djvu -files. Bummer! Fox gets into a nonsensical endless loop offering the same nonsensical option time and again. Bummer! (see the warning in the link above, acknowledging this)
+[ffox](http://kb.mozillazine.org/File_types_and_download_actions)  states that they couldnt fix a glaring bug since 2016. As a consequence, you cannot modify "open with" so firefox itself opens a certain filetype, such as djvu -files. Bummer! Fox gets into a nonsensical endless loop offering the same nonsensical option time and again. Bummer! (see the warning in the link above, acknowledging this, plus google produces tons of links where people complain about this and mozi//a in reply dances around the real issue.)
 
 So an add-on author provided the fix which Mozilla Inc. cannot fix by themselves:
 
