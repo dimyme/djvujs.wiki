@@ -1,1 +1,1 @@
-Welcome to the djvujs wiki!
+home sweet home
