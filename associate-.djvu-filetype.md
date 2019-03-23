@@ -21,4 +21,8 @@ use this     https://addons.mozilla.org/en-US/firefox/addon/open-in-browser/    
 How to combine it with   https://addons.mozilla.org/en-US/firefox/addon/djvu-js-viewer/    which otherwise works?  If you manage to do it using the above links to working DJVU content, you can proudly call yourself a power-user. Well I failed with a plethora or errors, loops, freezes and WTFs.
 
 But still one cannot open some "file123.djvu" directly with firefox and see the content straight away. Bummer!
+
+issues discussed at:
+https://github.com/RussCoder/djvujs/issues/13
+
  
