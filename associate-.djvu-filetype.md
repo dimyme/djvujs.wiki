@@ -26,6 +26,7 @@ But still one cannot open some "file123.djvu" directly with firefox and see the 
 
 ### issues discussed at:
 https://github.com/RussCoder/djvujs/issues/13
+
 https://github.com/Rob--W/open-in-browser/issues/55
 
  
