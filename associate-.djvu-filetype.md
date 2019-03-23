@@ -29,7 +29,7 @@ But still one cannot open some "file123.djvu" directly with firefox and see the 
 ***
 ## Conclusion: WON'T_FIX
 
-Mozilla intended Firefox to open (associated) HTML and .XPI files, but not much else. It is not possible to open e.g. DJVU files or EPUB-files directly. Bummer!
+Mozilla intended Firefox to open (associated) HTML and .XPI files, but not much else. It is not possible to open e.g. DJVU files or EPUB-files directly (meaning by click on file in file-explorer KDE Dolphin or the likes). Bummer!
 
 http://kb.mozillazine.org/Opening_files_using_plugins seems not to contradict this.
 
