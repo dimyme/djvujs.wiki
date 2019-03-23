@@ -13,6 +13,7 @@ in contrast, try experimenting with this link:
 
           http://portecle.sourceforge.net/webstart/portecle.jnlp
 ***
+http://portecle.sourceforge.net/webstart/portecle.jnlp
 ***
 associate .djvu filetype to open directly with ffox:
 
