@@ -1,10 +1,4 @@
-
-djvu.org/docs/2001_efficient_compression.djvu
-
-***
-
-
-http://djvu.org/docs/2001_efficient_compression.djvu
+ http://djvu.org/docs/2001_efficient_compression.djvu
 
 ***
 
@@ -14,7 +8,7 @@ http://djvu.org/docs/2001_efficient_compression.djvu
 ***
 
 
-link:   djvu.org/docs/2001_efficient_compression.djvu
+    link:   djvu.org/docs/2001_efficient_compression.djvu
 
 ***
 
