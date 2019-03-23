@@ -30,4 +30,5 @@ So an add-on author provided the fix which Mozilla cannot fix itself:
 
 use this [open in browser - add-on](https://addons.mozilla.org/en-US/firefox/addon/open-in-browser/) to modify "file opening" behaviour of the Fox, and see DJVU content straight away.
 
+So it claims. If you manage to do it using the above links, you can proudly call yourself a power-user. Well I failed with a plethora or errors, loops, freezes and WTFs.
  
